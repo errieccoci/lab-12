@@ -1,0 +1,5 @@
+C:\Users\pingu\OneDrive\Documenti\uni\programmazione ad oggetti\oop-lab12\lab12\122-es2\build\classes\java\main\it\unibo\es2\GUI.class
+C:\Users\pingu\OneDrive\Documenti\uni\programmazione ad oggetti\oop-lab12\lab12\122-es2\build\classes\java\main\it\unibo\es2\Logics.class
+C:\Users\pingu\OneDrive\Documenti\uni\programmazione ad oggetti\oop-lab12\lab12\122-es2\build\classes\java\main\it\unibo\es2\LogicsImpl.class
+C:\Users\pingu\OneDrive\Documenti\uni\programmazione ad oggetti\oop-lab12\lab12\122-es2\build\classes\java\main\it\unibo\es2\Pair.class
+C:\Users\pingu\OneDrive\Documenti\uni\programmazione ad oggetti\oop-lab12\lab12\122-es2\build\classes\java\main\it\unibo\es2\Test.class
